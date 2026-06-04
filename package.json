@@ -1,0 +1,26 @@
+{
+  "name": "library-mgnt-sys",
+  "version": "1.0.0",
+  "description": "LMS using express.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dheeraj-raj/library-mgnt-sys.git"
+  },
+  "author": "dk",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Dheeraj-raj/library-mgnt-sys/issues"
+  },
+  "homepage": "https://github.com/Dheeraj-raj/library-mgnt-sys#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
