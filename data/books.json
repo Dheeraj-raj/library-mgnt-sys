@@ -1,82 +1,83 @@
-[
+{ "books": [
   {
-    "id": 1,
+    "id": "1",
     "name": "The Silent Forest",
     "author": "Amelia Carter",
     "genre": "Mystery",
-    "price": 349,
+    "price": "349",
     "publisher": "HarperCollins"
   },
   {
-    "id": 2,
+    "id": "2",
     "name": "Beyond the Horizon",
     "author": "Rajesh Mehta",
     "genre": "Adventure",
-    "price": 499,
+    "price": "499",
     "publisher": "Penguin Random House"
   },
   {
-    "id": 3,
+    "id": "3",
     "name": "Whispers of Time",
     "author": "Elena Rodriguez",
     "genre": "Romance",
-    "price": 299,
+    "price": "299",
     "publisher": "Macmillan"
   },
   {
-    "id": 4,
+    "id": "4",
     "name": "Code of Shadows",
     "author": "Michael Tan",
     "genre": "Thriller",
-    "price": 599,
+    "price": "599",
     "publisher": "Simon & Schuster"
   },
   {
-    "id": 5,
+    "id": "5",
     "name": "Gardens of Serenity",
     "author": "Priya Kapoor",
     "genre": "Non-Fiction",
-    "price": 399,
+    "price": "399",
     "publisher": "Oxford University Press"
   },
   {
-    "id": 6,
+    "id": "6",
     "name": "Echoes of the Deep",
     "author": "Daniel Hughes",
     "genre": "Science Fiction",
-    "price": 450,
+    "price": "450",
     "publisher": "Tor Books"
   },
   {
-    "id": 7,
+    "id": "7",
     "name": "The Last Kingdom",
     "author": "Sophia Bennett",
     "genre": "Historical Fiction",
-    "price": 550,
+    "price": "550",
     "publisher": "Bloomsbury"
   },
   {
-    "id": 8,
+    "id": "8",
     "name": "Mind Over Matter",
     "author": "Arjun Desai",
     "genre": "Self-Help",
-    "price": 275,
+    "price": "275",
     "publisher": "Rupa Publications"
   },
   {
-    "id": 9,
-    "name": "Dreamcatcher’s Path",
+    "id": "9",
+    "name": "Dreamcatchers Path",
     "author": "Hannah Lee",
     "genre": "Fantasy",
-    "price": 499,
+    "price": "499",
     "publisher": "Orbit"
   },
   {
-    "id": 10,
+    "id": "10",
     "name": "Waves of Change",
     "author": "Oliver Grant",
     "genre": "Biography",
-    "price": 650,
+    "price": "650",
     "publisher": "Vintage"
   }
 ]
+}
